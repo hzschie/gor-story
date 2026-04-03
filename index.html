@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Scrollytelling Navigation</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/horizontal-nav.css">
+    <link rel="stylesheet" href="css/stories.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- GSAP and ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="main-header">
+        <div class="header-content">
+            <h1 class="site-title">Die Toten des Arbeitserziehungslager Reichenau</h1>
+            <nav class="header-nav">
+                <ul class="nav-menu">
+                    <li><a href="#story1" class="nav-link" data-story="story1">Geschichte 1</a></li>
+                    <li><a href="#story2" class="nav-link" data-story="story2">Geschichte 2</a></li>
+                    <li><a href="#story3" class="nav-link" data-story="story3">Geschichte 3</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Horizontal Scroll Container -->
+    <main class="horizontal-scroll-container" id="horizontalContainer">
+        <div class="scroll-content" id="scrollContent">
+            <!-- Background Image -->
+            <div class="background-image" id="backgroundImage">
+                <img src="assets/patches.svg" alt="Journey Background" />
+            </div>
+            
+            <!-- Story Anchors (Visual Indicators) -->
+            <div class="story-anchor" id="anchor-story1" data-story="story1">
+                <div class="anchor-marker">
+                    <span class="anchor-label">1</span>
+                </div>
+            </div>
+            
+            <div class="story-anchor" id="anchor-story2" data-story="story2">
+                <div class="anchor-marker">
+                    <span class="anchor-label">2</span>
+                </div>
+            </div>
+            
+            <div class="story-anchor" id="anchor-story3" data-story="story3">
+                <div class="anchor-marker">
+                    <span class="anchor-label">3</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pagination Dots -->
+    <div class="pagination-dots" id="paginationDots">
+        <button class="dot" data-story="story1" aria-label="Go to Story 1"></button>
+        <button class="dot" data-story="story2" aria-label="Go to Story 2"></button>
+        <button class="dot" data-story="story3" aria-label="Go to Story 3"></button>
+    </div>
+
+    <!-- Story Overlays -->
+    <div class="story-overlay" id="story1-overlay" data-story="story1">
+        <div class="story-container">
+            <button class="close-story" aria-label="Close story">
+                <span>&times;</span>
+            </button>
+            
+            <div class="story-header">
+                <h2 class="story-title">Story 1</h2>
+            </div>
+            
+            <div class="story-content">
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <img src="assets/story1-placeholder.jpg" alt="Story 1 Image" class="story-image">
+                        <div class="section-text">
+                            <h3>Chapter 1: The Beginning</h3>
+                            <p>This is the first story in our horizontal scrollytelling journey. As you scroll down, you'll discover more content with beautiful animations powered by GSAP ScrollTrigger.</p>
+                            <p>The horizontal scroll is now locked, and the background has been blurred to help you focus on this story.</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <div class="section-text">
+                            <h3>The Journey Continues</h3>
+                            <p>Each section of the story can have its own unique scrollytelling effects. Elements can fade in, slide, or transform as you scroll.</p>
+                            <blockquote>"Every great journey begins with a single step."</blockquote>
+                        </div>
+                        <img src="assets/story1-placeholder.jpg" alt="Story 1 Detail" class="story-image">
+                    </div>
+                </section>
+                
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <img src="assets/story1-placeholder.jpg" alt="Story 1 Conclusion" class="story-image">
+                        <div class="section-text">
+                            <h3>Final Thoughts</h3>
+                            <p>This concludes Story 1. Press ESC or click the × button to return to horizontal navigation and explore the next stories.</p>
+                            <p class="hint">Tip: Use the header menu or pagination dots to jump to different stories!</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-overlay" id="story2-overlay" data-story="story2">
+        <div class="story-container">
+            <button class="close-story" aria-label="Close story">
+                <span>&times;</span>
+            </button>
+            
+            <div class="story-header">
+                <h2 class="story-title">Story 2</h2>
+            </div>
+            
+            <div class="story-content">
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <img src="assets/story2-placeholder.jpg" alt="Story 2 Image" class="story-image">
+                        <div class="section-text">
+                            <h3>Chapter 2: The Middle</h3>
+                            <p>Welcome to the second story! This demonstrates how multiple stories can coexist in the same horizontal navigation system.</p>
+                            <p>Each story is independently configured with its own anchor position along the horizontal axis.</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <div class="section-text">
+                            <h3>Exploring Deeper</h3>
+                            <p>The scrollytelling effects in this story are powered by GSAP ScrollTrigger, providing smooth, performant animations.</p>
+                            <blockquote>"The middle of the journey is where transformation happens."</blockquote>
+                        </div>
+                        <img src="assets/story2-placeholder.jpg" alt="Story 2 Detail" class="story-image">
+                    </div>
+                </section>
+                
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <img src="assets/story2-placeholder.jpg" alt="Story 2 Conclusion" class="story-image">
+                        <div class="section-text">
+                            <h3>Moving Forward</h3>
+                            <p>Story 2 complete! Continue your journey by pressing ESC and scrolling horizontally to discover Story 3.</p>
+                            <p class="hint">Tip: The pagination dots at the bottom show your current position!</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <div class="story-overlay" id="story3-overlay" data-story="story3">
+        <div class="story-container">
+            <button class="close-story" aria-label="Close story">
+                <span>&times;</span>
+            </button>
+            
+            <div class="story-header">
+                <h2 class="story-title">Story 3</h2>
+            </div>
+            
+            <div class="story-content">
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <img src="assets/story3-placeholder.jpg" alt="Story 3 Image" class="story-image">
+                        <div class="section-text">
+                            <h3>Chapter 3: The End</h3>
+                            <p>You've reached the final story in this horizontal scrollytelling journey. This is where all the threads come together.</p>
+                            <p>The dual-axis scroll system allows for a unique storytelling experience that blends horizontal exploration with vertical depth.</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <div class="section-text">
+                            <h3>The Conclusion</h3>
+                            <p>This framework can be extended to include more stories, different types of content, and various scrollytelling effects.</p>
+                            <blockquote>"Every ending is a new beginning."</blockquote>
+                        </div>
+                        <img src="assets/story3-placeholder.jpg" alt="Story 3 Detail" class="story-image">
+                    </div>
+                </section>
+                
+                <section class="story-section" data-scroll-section>
+                    <div class="section-content">
+                        <img src="assets/story3-placeholder.jpg" alt="Story 3 Conclusion" class="story-image">
+                        <div class="section-text">
+                            <h3>Thank You</h3>
+                            <p>Thank you for exploring this scrollytelling journey! Feel free to navigate back through the stories or start over.</p>
+                            <p class="hint">Press ESC to exit and explore the horizontal navigation freely!</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="js/config.js"></script>
+    <script src="js/scroll-manager.js"></script>
+    <script src="js/story-manager.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

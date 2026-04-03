@@ -1,0 +1,389 @@
+/* Responsive Design */
+
+/* Tablet (landscape) */
+@media (max-width: 1024px) {
+    :root {
+        --header-height: 70px;
+        --spacing-lg: 3rem;
+        --spacing-xl: 4rem;
+    }
+    
+    .site-title {
+        font-size: 1.25rem;
+    }
+    
+    .nav-menu {
+        gap: var(--spacing-sm);
+    }
+    
+    .nav-link {
+        font-size: 0.875rem;
+        padding: var(--spacing-xs);
+    }
+    
+    .story-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-content {
+        gap: var(--spacing-md);
+    }
+    
+    .section-text h3 {
+        font-size: 1.75rem;
+    }
+    
+    .section-text p {
+        font-size: 1rem;
+    }
+}
+
+/* Tablet (portrait) and Mobile (landscape) */
+@media (max-width: 768px) {
+    :root {
+        --header-height: 60px;
+        --spacing-md: 1.5rem;
+        --spacing-lg: 2rem;
+        --spacing-xl: 3rem;
+    }
+    
+    .header-content {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .site-title {
+        font-size: 1rem;
+    }
+    
+    .nav-menu {
+        gap: var(--spacing-xs);
+    }
+    
+    .nav-link {
+        font-size: 0.75rem;
+        padding: 0.25rem 0.5rem;
+    }
+    
+    /* Single column layout for stories */
+    .section-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .story-section:nth-child(even) .section-content {
+        direction: ltr;
+    }
+    
+    .story-title {
+        font-size: 2rem;
+    }
+    
+    .section-text h3 {
+        font-size: 1.5rem;
+    }
+    
+    .section-text p {
+        font-size: 0.9375rem;
+    }
+    
+    blockquote {
+        font-size: 1rem;
+        padding: var(--spacing-sm);
+    }
+    
+    /* Adjust story container padding */
+    .story-container {
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+    
+    /* Close button adjustments */
+    .close-story {
+        width: 40px;
+        height: 40px;
+        font-size: 1.5rem;
+        top: calc(var(--header-height) + var(--spacing-sm));
+        right: var(--spacing-sm);
+    }
+    
+    /* Pagination dots */
+    .pagination-dots {
+        bottom: var(--spacing-sm);
+        padding: 0.25rem 0.5rem;
+        gap: 0.75rem;
+    }
+    
+    .dot {
+        width: 8px;
+        height: 8px;
+        border-width: 1.5px;
+    }
+    
+    .dot.active {
+        width: 8px;
+        height: 8px;
+        transform: scale(1.5);
+    }
+    
+    /* Anchor markers */
+    .anchor-marker {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .anchor-label {
+        font-size: 0.625rem;
+    }
+}
+
+/* Mobile (portrait) */
+@media (max-width: 480px) {
+    :root {
+        --header-height: 60px;
+        --spacing-sm: 0.75rem;
+        --spacing-md: 1rem;
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+    }
+    
+    h1 {
+        font-size: 1.75rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1.25rem;
+    }
+    
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 0.5rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .site-title {
+        font-size: 0.75rem;
+        line-height: 1.2;
+        max-width: 40%;
+    }
+    
+    .header-nav {
+        justify-content: flex-end;
+        flex: 1;
+    }
+    
+    .nav-menu {
+        gap: 0.375rem;
+    }
+    
+    .nav-link {
+        font-size: 0.625rem;
+        padding: 0.375rem 0.5rem;
+        white-space: nowrap;
+    }
+    
+    .story-title {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+    }
+    
+    .section-text h3 {
+        font-size: 1.25rem;
+    }
+    
+    .section-text p {
+        font-size: 0.875rem;
+        line-height: 1.6;
+    }
+    
+    blockquote {
+        font-size: 0.9375rem;
+        padding: var(--spacing-sm);
+        margin: var(--spacing-sm) 0;
+    }
+    
+    /* Reduce section min-height on mobile */
+    .story-section {
+        min-height: 80vh;
+        padding: var(--spacing-md) 0;
+    }
+    
+    /* Story content gap */
+    .story-content {
+        gap: var(--spacing-lg);
+    }
+    
+    /* Close button smaller on mobile */
+    .close-story {
+        width: 36px;
+        height: 36px;
+        font-size: 1.25rem;
+        top: calc(var(--header-height) + 0.5rem);
+        right: 0.5rem;
+    }
+    
+    /* Hide anchor labels on very small screens */
+    .anchor-label {
+        display: none;
+    }
+    
+    .anchor-marker {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Pagination adjustments */
+    .pagination-dots {
+        bottom: 1rem;
+        padding: 0;
+        gap: 0.625rem;
+    }
+    
+    .dot {
+        width: 6px;
+        height: 6px;
+        border-width: 1.5px;
+    }
+    
+    .dot.active {
+        width: 6px;
+        height: 6px;
+        transform: scale(1.5);
+    }
+}
+
+/* Touch device adjustments */
+@media (hover: none) and (pointer: coarse) {
+    /* Increase touch targets */
+    .nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+    
+    .dot {
+        position: relative;
+        min-width: initial;
+        min-height: initial;
+    }
+    
+    /* Increase touch target with pseudo-element */
+    .dot::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 44px;
+        min-height: 44px;
+    }
+    
+    .close-story {
+        min-width: 44px;
+        min-height: 44px;
+    }
+    
+    /* Remove hover effects on touch devices */
+    .anchor-marker:hover {
+        transform: none;
+    }
+    
+    .nav-link:hover {
+        background: none;
+        color: var(--primary-color);
+    }
+    
+    /* Active states for touch */
+    .anchor-marker:active {
+        transform: scale(0.95);
+    }
+    
+    .dot:active {
+        transform: scale(0.9);
+    }
+}
+
+/* Landscape orientation optimizations */
+@media (max-height: 600px) and (orientation: landscape) {
+    .story-section {
+        min-height: 150vh;
+    }
+    
+    .story-container {
+        padding: var(--spacing-md);
+    }
+    
+    .story-header {
+        margin-bottom: var(--spacing-md);
+    }
+}
+
+/* High DPI / Retina displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Ensure images look crisp on retina displays */
+    .story-image {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .anchor-marker,
+    .anchor-marker::before {
+        animation: none !important;
+    }
+}
+
+/* Dark mode support (if device prefers dark) */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-dark: #eceff1;
+        --bg-light: #303c59;
+    }
+    
+    .main-header {
+        background: rgba(48, 60, 89, 0.95);
+    }
+    
+    .site-title,
+    .nav-link {
+        color: var(--text-light);
+    }
+    
+    .nav-link:hover {
+        background: var(--accent-color);
+        color: var(--text-light);
+    }
+}
+
+/* Print styles */
+@media print {
+    .main-header,
+    .pagination-dots,
+    .close-story,
+    .story-anchor {
+        display: none !important;
+    }
+    
+    .story-overlay {
+        position: relative;
+        opacity: 1;
+        background: white;
+        color: black;
+    }
+    
+    .story-section {
+        page-break-inside: avoid;
+    }
+}
